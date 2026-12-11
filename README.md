@@ -92,6 +92,8 @@ Developing my skills in Git, GitHub, programming, artificial intelligence and cr
 
 ## 🔗 Portfolio
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aldo%20Alves-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aldoalves/)
+[![Behance](https://img.shields.io/badge/Behance-Portfolio-1769FF?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/aldoalves)
 [![Behance](https://img.shields.io/badge/Behance-Selected%20project-1769FF?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/gallery/257268125/Electrolux-Retail-Pr-Impressao-Automacao-IA)
 [![GitHub](https://img.shields.io/badge/GitHub-aldo--alves-181717?style=for-the-badge&logo=github)](https://github.com/aldo-alves)
 
